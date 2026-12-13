@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-02)
+## Unreleased (2026-12-13)
 
 <section class="bug-fixes">
 
@@ -23,6 +23,14 @@
 
 <details>
 
+-   [`619e10f`](https://github.com/stdlib-js/stdlib/commit/619e10f86813acacefc5467d10e3c6be2bb8d521) - **docs:** update Markdown equation elements _(by stdlib-bot)_
+-   [`75382b3`](https://github.com/stdlib-js/stdlib/commit/75382b370f012e8d083292e07a4942eb865f6c0d) - **docs:** update Markdown equation elements _(by stdlib-bot)_
+-   [`9c3df39`](https://github.com/stdlib-js/stdlib/commit/9c3df39b538b735a156713bf842b66e30c9fc353) - **docs:** update Markdown equation SVGs _(by stdlib-bot)_
+-   [`39cce47`](https://github.com/stdlib-js/stdlib/commit/39cce4766341c55fe4d1f8b36ef8a2c5504b2197) - **docs:** fix README equation in `stats/base/dists/rayleigh/kurtosis` [(#16228)](https://github.com/stdlib-js/stdlib/pull/16228) _(by Prashant Kumar Yadav)_
+-   [`c429225`](https://github.com/stdlib-js/stdlib/commit/c429225cd3b8b6a772992a24659d47702566f688) - **refactor:** use `constants/float64/nan` in `stats/base/dists/rayleigh/mode` [(#16623)](https://github.com/stdlib-js/stdlib/pull/16623) _(by Karan Gupta)_
+-   [`04f716f`](https://github.com/stdlib-js/stdlib/commit/04f716f5b8069689d2a64c94040e1ac37167cf3f) - **refactor:** use `constants/float64/nan` in `stats/base/dists/rayleigh/median` [(#16619)](https://github.com/stdlib-js/stdlib/pull/16619) _(by Karan Gupta)_
+-   [`78b35ec`](https://github.com/stdlib-js/stdlib/commit/78b35ec7001041bac96f249a7f713c7deec18b3b) - **refactor:** use `constants/float64/nan` in `stats/base/dists/rayleigh/mean` [(#16607)](https://github.com/stdlib-js/stdlib/pull/16607) _(by Karan Gupta)_
+-   [`7349dff`](https://github.com/stdlib-js/stdlib/commit/7349dffeddd90289879f06e70acc1be8544af75b) - **style:** add missing whitespace [(#16507)](https://github.com/stdlib-js/stdlib/pull/16507) _(by Philipp Burckhardt)_
 -   [`d2b4777`](https://github.com/stdlib-js/stdlib/commit/d2b4777be5485be8aac215a3ded0dc5ece0699ed) - **test:** migrate `stats/base/dists/rayleigh/logpdf` to ULP-based assertions [(#16294)](https://github.com/stdlib-js/stdlib/pull/16294) _(by Philipp Burckhardt)_
 -   [`93ff629`](https://github.com/stdlib-js/stdlib/commit/93ff6292ffe553b71e3693be2353ff7e5096898c) - **test:** migrate `stats/base/dists/rayleigh/median` to ULP-based assertions [(#15971)](https://github.com/stdlib-js/stdlib/pull/15971) _(by Athan Reines)_
 -   [`fb22302`](https://github.com/stdlib-js/stdlib/commit/fb22302cd23bfc9edab5e17d428849384b79cf6d) - **test:** migrate `stats/base/dists/rayleigh/logpdf` to ULP-based assertions [(#15409)](https://github.com/stdlib-js/stdlib/pull/15409) _(by Aryan kumar, Athan Reines)_
@@ -62,12 +70,14 @@
 
 ### Contributors
 
-A total of 5 people contributed to this release. Thank you to the following contributors:
+A total of 7 people contributed to this release. Thank you to the following contributors:
 
 -   Aryan kumar
 -   Athan Reines
+-   Karan Gupta
 -   Om Anand
 -   Philipp Burckhardt
+-   Prashant Kumar Yadav
 -   anee3
 
 </section>
